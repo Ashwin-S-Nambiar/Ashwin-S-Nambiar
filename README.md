@@ -6,7 +6,7 @@ Currently at **[thoughtful engineering](https://thoughtful.site)** building **[l
 #
 ### Some of my work
 
-- **[Tend](https://tend.ashwin.co.in)** — A gentle Android medicine reminder, with schedules built around meals and bedtime.
+- **[Tend](https://tend.ashwin.co.in)** — A gentle medicine reminder for iPhone and Android, with schedules built around meals and bedtime.
 - **[MovieVault](https://movievault.ashwin.co.in)** — Discover films and series, explore details, and manage a watchlist.
 - **[Inspect](https://inspect.ashwin.co.in)** — Document projects and experiments with notes linked to screenshots and screen recordings.
 - **[Pasteup](https://pasteup.ashwin.co.in)** — Create memes from templates or your own images, position captions, and save or share it.
